@@ -5,7 +5,6 @@ localement via **Lando** et déployé automatiquement sur une **VM Debian / Apac
 via **GitHub Actions**.
 
 ---
-
 ##  Structure du projet
 
 ```
